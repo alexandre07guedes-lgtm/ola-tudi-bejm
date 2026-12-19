@@ -3,107 +3,77 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f6faf4">
-<meta name="description" content="Inspiração e orientações gerais para construir hábitos saudáveis com equilíbrio e constância.">
-<title>Emagrecimento Saudável | Sua evolução começa hoje</title>
+<meta name="theme-color" content="#fbf8f4">
+<meta name="description" content="Materiais digitais de apoio para psicopedagogas: anamnese, modelos de relatório, plano de intervenção e atividades em PDF para estimular a fala infantil.">
+<title>Psicopedagogas | Relatórios, Anamnese e Plano de Intervenção</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--green:#2d7b43;--deep:#174b2b;--lime:#dff0d8;--pale:#f6faf4;--ink:#1d3023;--muted:#68776b;--white:#fff}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--pale);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-a{color:inherit}
-.wrap{width:min(1120px,92%);margin:auto}
-nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--deep);font-weight:850;font-size:1.05rem;text-decoration:none}
-.brand-mark{display:grid;place-items:center;width:38px;height:38px;border-radius:13px;background:var(--green);color:white;font-size:1.25rem}
-.nav-links{display:flex;gap:26px;color:#526455;font-size:.92rem}
-.nav-links a{text-decoration:none}.nav-links a:hover{color:var(--green)}
-.hero{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:44px;padding:48px 0 62px}
-.kicker{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:.78rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}
-.kicker:before{content:"";width:24px;height:2px;background:var(--green)}
-h1{font-size:clamp(2.65rem,5.8vw,4.7rem);line-height:1.04;letter-spacing:-.055em;color:var(--deep);margin:17px 0}
-h1 span{color:var(--green)}
-.lead{font-size:1.12rem;color:var(--muted);max-width:560px;margin:0 0 25px}
-.actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.btn{display:inline-flex;justify-content:center;align-items:center;padding:13px 21px;border-radius:999px;text-decoration:none;font-weight:750;background:var(--green);color:white;box-shadow:0 8px 18px #2d7b4326}
-.btn:hover{background:var(--deep);transform:translateY(-1px)}
-.text-link{color:var(--deep);font-weight:750;text-decoration:none;padding:10px}
-.hero-art{position:relative;background:linear-gradient(145deg,#e4f2df,#f9fcf7);border-radius:38px;min-height:390px;display:grid;place-items:center;padding:26px;overflow:hidden}
-.hero-art:before,.hero-art:after{content:"";position:absolute;border-radius:50%;background:#cce5c4;opacity:.55}
-.hero-art:before{width:230px;height:230px;right:-70px;top:-75px}.hero-art:after{width:150px;height:150px;left:-55px;bottom:-55px}
-.hero-art img{position:relative;z-index:1;width:100%;max-width:470px;filter:drop-shadow(0 16px 20px #244b2415)}
-.pill{position:absolute;z-index:2;left:20px;bottom:20px;background:white;border:1px solid #e2ecdf;border-radius:15px;padding:11px 15px;font-size:.84rem;font-weight:750;color:var(--deep);box-shadow:0 8px 24px #173b1710}
-section{padding:42px 0}
-.section-head{text-align:center;max-width:680px;margin:0 auto 28px}
-.eyebrow{color:var(--green);font-size:.76rem;font-weight:850;letter-spacing:.14em;text-transform:uppercase}
-h2{color:var(--deep);font-size:clamp(1.75rem,3vw,2.45rem);line-height:1.15;letter-spacing:-.035em;margin:9px 0}
-.section-head p{color:var(--muted);margin:10px 0}
-.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
-.benefit{background:white;border:1px solid #e5eee2;border-radius:20px;padding:23px;box-shadow:0 9px 25px #173b1708}
-.icon{width:44px;height:44px;border-radius:14px;background:var(--lime);display:grid;place-items:center;font-size:1.35rem;margin-bottom:13px}
-.benefit h3{color:var(--deep);margin:0 0 6px;font-size:1.05rem}.benefit p{color:var(--muted);font-size:.93rem;margin:0}
-.evolution{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center;background:#edf6e9;border:1px solid #e0ecdc;border-radius:28px;padding:clamp(22px,4vw,42px)}
-.evolution h2{margin-top:8px}.evolution p{color:var(--muted)}
-.evolution img{display:block;width:100%;border-radius:18px;background:white}
-.note{font-size:.78rem;color:#718073;margin-top:10px}
-.habits{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.habit{display:flex;gap:14px;align-items:flex-start;background:white;border:1px solid #e5eee2;border-radius:17px;padding:19px}
-.habit .icon{flex:none;margin:0}.habit strong{display:block;color:var(--deep);margin-bottom:3px}.habit p{margin:0;color:var(--muted);font-size:.91rem}
-.cta{margin:40px 0 26px;background:var(--deep);color:white;border-radius:26px;padding:38px 25px;text-align:center}
-.cta h2{color:white;margin:0 0 8px}.cta p{max-width:650px;margin:0 auto 20px;color:#d9e9dc}
-.cta .btn{background:white;color:var(--deep);box-shadow:none}.cta .btn:hover{background:var(--lime)}
-footer{text-align:center;padding:10px 0 34px;color:var(--muted);font-size:.8rem}
-@media(max-width:760px){.nav-links{gap:13px;font-size:.82rem}.hero{grid-template-columns:1fr;padding:30px 0 42px;gap:25px}.hero-art{min-height:290px}.benefits{grid-template-columns:1fr}.evolution{grid-template-columns:1fr}.habits{grid-template-columns:1fr}}
-@media(max-width:430px){nav{height:auto;padding:17px 0;align-items:flex-start}.nav-links{gap:10px;flex-direction:column;text-align:right}.brand{font-size:.94rem}.brand-mark{width:34px;height:34px}}
+:root{--ink:#252c36;--muted:#68717d;--purple:#7355a6;--purple2:#5b4388;--lilac:#eee8f7;--peach:#f6dfd0;--cream:#fbf8f4;--white:#fff;--line:#ece6df;--mint:#e4eee7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 'DM Sans',sans-serif}a{color:inherit}.wrap{width:min(1160px,92%);margin:auto}
+.topline{background:#f0eaf6;color:#5b4388;text-align:center;font-size:.82rem;font-weight:700;padding:9px 14px}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 1rem Manrope,sans-serif;color:var(--purple2)}.brandmark{display:grid;place-items:center;width:38px;height:38px;background:var(--purple);color:#fff;border-radius:13px;font-size:1.15rem}.navlinks{display:flex;gap:25px;font-size:.9rem;color:#5f6670}.navlinks a{text-decoration:none}.navlinks a:hover{color:var(--purple)}
+.hero{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:42px;padding:44px 0 70px}.tag{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:99px;background:var(--lilac);color:var(--purple2);font-size:.76rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}.tag:before{content:'✦';font-size:.9rem}
+h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.14;letter-spacing:-.035em}h1{font-size:clamp(2.55rem,5.4vw,4.55rem);margin:19px 0 17px;color:#292b38}h1 span{color:var(--purple)}.lead{font-size:1.1rem;color:var(--muted);max-width:580px;margin:0 0 25px}.checklist{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:9px;color:#454d58;font-size:.95rem}.checklist li:before{content:'✓';display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#e4eee7;color:#427354;font-weight:900;margin-right:9px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 23px;border-radius:12px;background:var(--purple);color:white;text-decoration:none;font-weight:800;box-shadow:0 9px 22px #7355a633;transition:.2s}.btn:hover{background:var(--purple2);transform:translateY(-2px)}.micro{display:block;margin:11px 0 0 3px;color:#7b8189;font-size:.78rem}
+.visual{position:relative;padding:20px;background:linear-gradient(145deg,#f1eaf8,#f8e9dd);border-radius:30px;box-shadow:0 20px 55px #5b438814}.visual img{display:block;width:100%;height:auto;border-radius:18px}.floatnote{position:absolute;right:-15px;bottom:0;transform:translateY(25%);background:#fff;border:1px solid var(--line);border-radius:15px;padding:12px 16px;box-shadow:0 12px 30px #34274714;font-size:.82rem;font-weight:800;color:var(--purple2)}
+.trustrow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 42px}.trust{display:flex;align-items:center;gap:12px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:15px}.trust b{display:block;font-size:.9rem}.trust small{display:block;color:var(--muted);font-size:.78rem}.trust .ico{font-size:1.35rem}
+section{padding:64px 0}.sectionhead{text-align:center;max-width:730px;margin:0 auto 34px}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:800;color:var(--purple)}h2{font-size:clamp(1.9rem,3.6vw,2.8rem);margin:10px 0;color:#2b2d39}.sectionhead p{color:var(--muted);margin:10px 0 0}
+.pain{background:#f1ece7}.pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.pain-card{background:#fff;border:1px solid #e9e1d9;border-radius:18px;padding:22px}.pain-card .emoji{font-size:1.5rem}.pain-card h3{font-size:1.05rem;margin:12px 0 7px}.pain-card p{font-size:.9rem;color:var(--muted);margin:0}
+.materials{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.material{display:flex;gap:16px;padding:23px;background:#fff;border:1px solid var(--line);border-radius:19px;box-shadow:0 8px 24px #33251b08}.material .symbol{flex:none;width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:var(--lilac);font-size:1.4rem}.material:nth-child(2) .symbol{background:var(--peach)}.material:nth-child(3) .symbol{background:var(--mint)}.material h3{font-size:1.05rem;margin:2px 0 7px}.material p{margin:0;color:var(--muted);font-size:.9rem}
+.highlight{background:#30283e;color:white;border-radius:25px;padding:clamp(25px,4vw,43px);display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}.highlight h2{color:white;margin:0 0 10px}.highlight p{margin:0;color:#e2dce9;max-width:700px}.highlight .btn{background:#fff;color:var(--purple2);box-shadow:none;white-space:nowrap}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.step{padding:22px;border-radius:18px;background:#fff;border:1px solid var(--line)}.num{width:35px;height:35px;border-radius:11px;display:grid;place-items:center;background:var(--lilac);color:var(--purple2);font-weight:900}.step h3{font-size:1rem;margin:14px 0 6px}.step p{font-size:.89rem;color:var(--muted);margin:0}
+.offer{background:#f0eaf6}.offerbox{max-width:760px;margin:auto;background:white;border:1px solid #e3d9ee;border-radius:24px;padding:clamp(24px,4vw,42px);box-shadow:0 18px 45px #4d376814}.offerbox h2{text-align:center}.offerbox>p{text-align:center;color:var(--muted)}.offerlist{list-style:none;padding:0;margin:24px 0;display:grid;gap:12px}.offerlist li{display:flex;gap:10px;align-items:flex-start}.offerlist li:before{content:'✓';font-weight:900;color:#4c8a62}.offercta{text-align:center;border-top:1px solid var(--line);padding-top:23px}.offercta .btn{min-width:min(100%,360px)}.offercta small{display:block;color:#777f88;margin-top:10px}
+.faq{max-width:820px;margin:auto}.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px 19px;margin:10px 0}.faq summary{font-weight:800;cursor:pointer}.faq details p{color:var(--muted);margin:10px 0 0;font-size:.92rem}
+footer{text-align:center;padding:30px 0 42px;color:#7b8189;font-size:.78rem}footer p{max-width:850px;margin:7px auto}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:28px;padding-top:28px}.visual{max-width:620px;margin:auto}.trustrow{grid-template-columns:1fr}.pain-grid,.steps{grid-template-columns:1fr}.highlight{grid-template-columns:1fr}.highlight .btn{justify-self:start}}
+@media(max-width:560px){nav{height:auto;padding:15px 0}.navlinks{display:none}.hero{padding-bottom:45px}.materials{grid-template-columns:1fr}section{padding:48px 0}.floatnote{right:5px}.topline{font-size:.73rem}}
 </style>
 </head>
 <body>
+<div class="topline">Materiais digitais de apoio para sua rotina psicopedagógica ✨</div>
 <div class="wrap">
-<nav aria-label="Navegação principal">
-<a class="brand" href="#"><span class="brand-mark">✦</span> Emagrecimento Saudável</a>
-<div class="nav-links"><a href="#beneficios">Benefícios</a><a href="#habitos">Hábitos</a><a href="#evolucao">Evolução</a></div>
-</nav>
+<nav aria-label="Navegação principal"><a class="brand" href="#"><span class="brandmark">✦</span> Psicopedagogas</a><div class="navlinks"><a href="#materiais">O que inclui</a><a href="#como-funciona">Como funciona</a><a href="#duvidas">Dúvidas</a></div></nav>
 <header class="hero">
 <div>
-<div class="kicker">Saúde • equilíbrio • bem-estar</div>
-<h1>Sua melhor versão começa com <span>pequenos passos.</span></h1>
-<p class="lead">Emagrecer com saúde não precisa ser uma corrida. É sobre cuidar de você, respeitar seu corpo e construir hábitos que façam sentido para a sua vida.</p>
-<div class="actions"><a class="btn" href="#habitos">Quero começar</a><a class="text-link" href="#beneficios">Descubra como funciona →</a></div>
+<span class="tag">Mais organização na sua prática</span>
+<h1>Mais segurança para atender. <span>Menos tempo criando materiais.</span></h1>
+<p class="lead">Tenha materiais de apoio para organizar seus atendimentos psicopedagógicos: anamnese, modelos de relatório, plano de intervenção e atividades em PDF para estimular a fala da criança.</p>
+<ul class="checklist"><li>Anamnese em PDF para conhecer melhor a criança</li><li>Modelos de relatório e plano de intervenção</li><li>Atividades em PDF para trabalhar a fala infantil</li></ul>
+<a class="btn" href="#comprar">Quero conhecer os materiais <span>→</span></a><small class="micro">Arquivos digitais em PDF • Acesso para utilizar no seu ritmo</small>
 </div>
-<div class="hero-art">
-<img src="imagens/evolucao-ilustrativa.svg" alt="Ilustração conceitual sobre evolução e hábitos saudáveis">
-<div class="pill">🌱 Um passo de cada vez</div>
-</div>
+<div class="visual"><img src="https://maletadafonoinfantil.site/imagens/mockup-topo.webp" alt="Apresentação visual dos materiais digitais e recursos de apoio ao atendimento infantil"><div class="floatnote">📚 Materiais de apoio para sua rotina</div></div>
 </header>
-
-<section id="beneficios">
-<div class="section-head"><div class="eyebrow">Mais do que números</div><h2>Cuide da saúde por inteiro</h2><p>Pequenas mudanças consistentes podem contribuir para uma rotina com mais disposição e qualidade de vida.</p></div>
-<div class="benefits">
-<article class="benefit"><div class="icon">⚡</div><h3>Mais disposição</h3><p>Uma rotina equilibrada pode ajudar você a se sentir mais ativo no dia a dia.</p></article>
-<article class="benefit"><div class="icon">💚</div><h3>Bem-estar</h3><p>Cuide também da saúde emocional, do descanso e da relação com seu corpo.</p></article>
-<article class="benefit"><div class="icon">🌿</div><h3>Hábitos duradouros</h3><p>Escolhas realistas e sustentáveis valem mais do que soluções rápidas.</p></article>
+<div class="trustrow">
+<div class="trust"><span class="ico">🗂️</span><div><b>Mais organização</b><small>Materiais reunidos em um só lugar</small></div></div>
+<div class="trust"><span class="ico">📝</span><div><b>Praticidade no preparo</b><small>Modelos para adaptar à sua realidade</small></div></div>
+<div class="trust"><span class="ico">💻</span><div><b>Formato digital</b><small>Arquivos em PDF</small></div></div>
 </div>
-</section>
-
-<section id="evolucao">
-<div class="evolution">
-<div><div class="eyebrow">Sua jornada é única</div><h2>Progresso não tem uma única aparência.</h2><p>Observe também conquistas como dormir melhor, ganhar força, ter mais energia e manter uma rotina que respeite seus limites.</p><p class="note"><strong>Importante:</strong> a imagem ao lado é uma ilustração fictícia, não representa uma pessoa real nem promete resultados. Cada organismo responde de forma diferente.</p></div>
-<img src="imagens/evolucao-ilustrativa.svg" alt="Ilustração fictícia de evolução, usada apenas como representação visual">
 </div>
-</section>
-
-<section id="habitos">
-<div class="section-head"><div class="eyebrow">Comece no seu ritmo</div><h2>4 hábitos para colocar em prática</h2><p>Não precisa mudar tudo de uma vez. Escolha um primeiro passo possível e avance com constância.</p></div>
-<div class="habits">
-<article class="habit"><div class="icon">🥗</div><div><strong>Alimentação equilibrada</strong><p>Busque variedade e refeições nutritivas, sem dietas extremas ou culpa.</p></div></article>
-<article class="habit"><div class="icon">🚶</div><div><strong>Movimento que dá prazer</strong><p>Encontre uma atividade de que goste e respeite seu condicionamento.</p></div></article>
-<article class="habit"><div class="icon">💧</div><div><strong>Hidratação</strong><p>Beba água ao longo do dia, considerando suas necessidades individuais.</p></div></article>
-<article class="habit"><div class="icon">🌙</div><div><strong>Sono e descanso</strong><p>Priorize boas noites de sono e momentos de recuperação.</p></div></article>
-</div>
-</section>
-
-<div class="cta"><h2>O importante é cuidar de você.</h2><p>Respeite seu tempo, celebre cada conquista e lembre-se: saúde é uma jornada, não uma competição.</p><a class="btn" href="#habitos">Dar meu primeiro passo</a></div>
-<footer>Conteúdo educativo e informativo. Para um plano individual e seguro, procure orientação de nutricionista e profissional de saúde.</footer>
-</div>
-</body>
-</html>
+<section class="pain"><div class="wrap"><div class="sectionhead"><span class="eyebrow">Sua rotina merece praticidade</span><h2>Você também sente que perde tempo preparando cada atendimento?</h2><p>Entre registros, conversas com responsáveis e planejamento, a organização dos materiais pode consumir horas da sua semana.</p></div><div class="pain-grid">
+<article class="pain-card"><span class="emoji">⏳</span><h3>Começar tudo do zero</h3><p>Preparar fichas, organizar informações e estruturar documentos repetidamente.</p></article>
+<article class="pain-card"><span class="emoji">📄</span><h3>Não saber por onde organizar</h3><p>Reunir dados da criança, registrar observações e planejar os próximos passos.</p></article>
+<article class="pain-card"><span class="emoji">🏡</span><h3>Manter a família envolvida</h3><p>Ter atividades de apoio para orientar a continuidade dos estímulos em casa.</p></article>
+</div></div></section>
+<section id="materiais"><div class="wrap"><div class="sectionhead"><span class="eyebrow">O que você vai encontrar</span><h2>Materiais pensados para apoiar diferentes etapas do atendimento</h2><p>Recursos digitais para ajudar na organização, no registro e no planejamento da sua prática profissional.</p></div><div class="materials">
+<article class="material"><div class="symbol">🧩</div><div><h3>Anamnese em PDF</h3><p>Um modelo para reunir informações relevantes sobre a história, o desenvolvimento e o contexto da criança, apoiando a etapa inicial do atendimento.</p></div></article>
+<article class="material"><div class="symbol">📝</div><div><h3>Modelos de relatório</h3><p>Estruturas de apoio para registrar observações, organizar informações e apresentar o acompanhamento de forma clara e profissional.</p></div></article>
+<article class="material"><div class="symbol">🎯</div><div><h3>Plano de intervenção</h3><p>Modelo para organizar objetivos, estratégias e etapas do trabalho de acordo com as necessidades identificadas na avaliação.</p></div></article>
+<article class="material"><div class="symbol">🗣️</div><div><h3>Atividades em PDF para estimular a fala</h3><p>Tarefas de apoio para trabalhar habilidades relacionadas à comunicação e incentivar a participação da criança nas atividades.</p></div></article>
+</div></div></section>
+<div class="wrap"><div class="highlight"><div><h2>Tenha mais clareza para planejar e registrar cada etapa.</h2><p>Use os modelos como ponto de partida, personalize os documentos e adapte as atividades aos objetivos e às necessidades de cada criança.</p></div><a class="btn" href="#comprar">Quero ver a oferta ↓</a></div></div>
+<section id="como-funciona"><div class="wrap"><div class="sectionhead"><span class="eyebrow">Simples de usar</span><h2>Como funciona?</h2><p>Você recebe os materiais digitais e utiliza conforme a sua rotina.</p></div><div class="steps">
+<article class="step"><span class="num">1</span><h3>Adquira o material</h3><p>Finalize a compra pelo link seguro que será disponibilizado nesta página.</p></article>
+<article class="step"><span class="num">2</span><h3>Acesse os arquivos</h3><p>Receba os materiais digitais em PDF conforme as condições da oferta.</p></article>
+<article class="step"><span class="num">3</span><h3>Adapte à sua prática</h3><p>Personalize os modelos e selecione atividades de acordo com cada caso.</p></article>
+</div></div></section>
+<section class="offer" id="comprar"><div class="wrap"><div class="offerbox"><span class="eyebrow" style="display:block;text-align:center">Seu material de apoio</span><h2>Organize sua rotina psicopedagógica com mais praticidade</h2><p>Um conjunto de recursos digitais para apoiar o registro, o planejamento e as atividades com crianças.</p><ul class="offerlist"><li>Anamnese em PDF</li><li>Modelos de relatório</li><li>Modelo de plano de intervenção</li><li>Atividades em PDF para estimular a fala da criança</li></ul><div class="offercta"><a class="btn" href="mailto:INSIRA-SEU-CONTATO-AQUI?subject=Quero%20comprar%20os%20materiais%20para%20psicopedagogas">Tenho interesse — quero comprar</a><small>O link definitivo de pagamento será configurado após você enviar o endereço do checkout.</small></div></div></div></section>
+<section id="duvidas"><div class="wrap"><div class="sectionhead"><span class="eyebrow">Perguntas frequentes</span><h2>Tire suas dúvidas</h2></div><div class="faq">
+<details><summary>Os materiais são físicos?</summary><p>Não. A proposta é de materiais digitais em PDF.</p></details>
+<details><summary>Posso editar os arquivos?</summary><p>Os arquivos mencionados nesta oferta são em PDF. A possibilidade de edição depende do formato específico de cada material.</p></details>
+<details><summary>As atividades substituem avaliação profissional?</summary><p>Não. São recursos de apoio e devem ser selecionados e adaptados pela profissional, considerando a avaliação, os objetivos e as necessidades individuais da criança.</p></details>
+<details><summary>As atividades garantem que a criança vai desenvolver a fala?</summary><p>Não há garantia de resultados. O desenvolvimento depende de diversos fatores e cada criança apresenta necessidades próprias.</p></details>
+</div></div></section>
+<footer><div class="wrap"><p>Material digital de apoio profissional. Os modelos não substituem a avaliação individual, o raciocínio clínico, a formação ou a responsabilidade técnica da profissional.</p><p>Preserve a confidencialidade e os dados pessoais das crianças e de suas famílias ao preencher, armazenar ou compartilhar documentos.</p><p>© 2026 • Psicopedagogas: relatório, anamnese e plano de intervenção.</p></div></footer>
+</body></html>
