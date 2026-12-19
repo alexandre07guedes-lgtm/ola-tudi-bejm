@@ -1,33 +1,109 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f4f8f2"><title>Emagrecimento com Saúde</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6faf4">
+<meta name="description" content="Inspiração e orientações gerais para construir hábitos saudáveis com equilíbrio e constância.">
+<title>Emagrecimento Saudável | Sua evolução começa hoje</title>
 <style>
-:root{--green:#287a3b;--deep:#174b29;--mint:#e9f5e5;--ink:#203126;--muted:#657568}
-*{box-sizing:border-box}body{margin:0;background:#f7faf6;color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
-main{width:min(920px,92%);margin:38px auto 60px}.hero{background:linear-gradient(135deg,#e7f5e2,#fff);border:1px solid #dcebd8;border-radius:26px;padding:clamp(24px,5vw,48px)}
-.eyebrow{color:var(--green);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
-h1{font-size:clamp(2.3rem,7vw,4.3rem);line-height:1.04;letter-spacing:-.04em;margin:12px 0;color:var(--deep)}
-p{margin:10px 0}.lead{font-size:1.12rem;color:var(--muted);max-width:650px}
-.tag{display:inline-block;background:#d7edcf;color:var(--deep);padding:6px 12px;border-radius:30px;font-size:.8rem;font-weight:700}
-section{margin:24px 0}.card{background:white;border:1px solid #e1eae0;border-radius:20px;padding:22px;box-shadow:0 8px 25px #183c1809}
-h2{margin:0 0 10px;font-size:1.35rem;color:var(--deep)}.proof{width:100%;display:block;border-radius:14px;margin:14px 0 8px}
-.note{font-size:.83rem;color:#6d786e}.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.step{background:var(--mint);border-radius:14px;padding:16px}.step strong{display:block;color:var(--deep);margin-bottom:4px}
-.call{background:var(--deep);color:#fff;border-radius:20px;padding:24px;text-align:center}.call h2{color:white}
-footer{text-align:center;color:var(--muted);font-size:.82rem;margin:28px 0}
-@media(max-width:600px){.steps{grid-template-columns:1fr}main{margin:18px auto 40px}.card{padding:17px}}
-</style></head>
-<body><main>
-<header class="hero"><span class="eyebrow">Saúde • constância • bem-estar</span><h1>Emagrecer com saúde começa com pequenos passos.</h1><p class="lead">Uma jornada possível, sem fórmulas mágicas ou cobranças. O foco é construir hábitos que façam bem ao corpo e que você consiga manter.</p><span class="tag">Seu ritmo. Sua evolução.</span></header>
-<section class="card"><h2>Uma evolução para inspirar</h2><img class="proof" src="imagens/evolucao-ilustrativa.svg" alt="Ilustração fictícia de antes e depois"><p class="note"><strong>Imagem meramente ilustrativa:</strong> as figuras não são pessoas reais e não comprovam um resultado verdadeiro. Cada corpo responde de uma maneira diferente.</p></section>
-<section class="card"><h2>4 hábitos para começar</h2><div class="steps">
-<div class="step"><strong>🥗 Alimentação equilibrada</strong>Prefira variedade, alimentos in natura e refeições que tragam saciedade.</div>
-<div class="step"><strong>🚶 Movimento diário</strong>Escolha uma atividade de que goste e aumente aos poucos, respeitando seus limites.</div>
-<div class="step"><strong>💧 Hidratação</strong>Beba água ao longo do dia, ajustando a quantidade às suas necessidades.</div>
-<div class="step"><strong>🌙 Sono e descanso</strong>Procure manter horários regulares e dar ao corpo tempo para recuperar.</div>
-</div></section>
-<section class="call"><h2>O importante é continuar.</h2><p>Valorize também as conquistas que a balança não mostra: mais disposição, força, saúde e confiança.</p></section>
-<footer>Conteúdo educativo. Para um plano individual e seguro, procure orientação de nutricionista e profissional de saúde.</footer>
-</main></body></html>
+:root{--green:#2d7b43;--deep:#174b2b;--lime:#dff0d8;--pale:#f6faf4;--ink:#1d3023;--muted:#68776b;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--pale);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit}
+.wrap{width:min(1120px,92%);margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--deep);font-weight:850;font-size:1.05rem;text-decoration:none}
+.brand-mark{display:grid;place-items:center;width:38px;height:38px;border-radius:13px;background:var(--green);color:white;font-size:1.25rem}
+.nav-links{display:flex;gap:26px;color:#526455;font-size:.92rem}
+.nav-links a{text-decoration:none}.nav-links a:hover{color:var(--green)}
+.hero{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:44px;padding:48px 0 62px}
+.kicker{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:.78rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}
+.kicker:before{content:"";width:24px;height:2px;background:var(--green)}
+h1{font-size:clamp(2.65rem,5.8vw,4.7rem);line-height:1.04;letter-spacing:-.055em;color:var(--deep);margin:17px 0}
+h1 span{color:var(--green)}
+.lead{font-size:1.12rem;color:var(--muted);max-width:560px;margin:0 0 25px}
+.actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;justify-content:center;align-items:center;padding:13px 21px;border-radius:999px;text-decoration:none;font-weight:750;background:var(--green);color:white;box-shadow:0 8px 18px #2d7b4326}
+.btn:hover{background:var(--deep);transform:translateY(-1px)}
+.text-link{color:var(--deep);font-weight:750;text-decoration:none;padding:10px}
+.hero-art{position:relative;background:linear-gradient(145deg,#e4f2df,#f9fcf7);border-radius:38px;min-height:390px;display:grid;place-items:center;padding:26px;overflow:hidden}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border-radius:50%;background:#cce5c4;opacity:.55}
+.hero-art:before{width:230px;height:230px;right:-70px;top:-75px}.hero-art:after{width:150px;height:150px;left:-55px;bottom:-55px}
+.hero-art img{position:relative;z-index:1;width:100%;max-width:470px;filter:drop-shadow(0 16px 20px #244b2415)}
+.pill{position:absolute;z-index:2;left:20px;bottom:20px;background:white;border:1px solid #e2ecdf;border-radius:15px;padding:11px 15px;font-size:.84rem;font-weight:750;color:var(--deep);box-shadow:0 8px 24px #173b1710}
+section{padding:42px 0}
+.section-head{text-align:center;max-width:680px;margin:0 auto 28px}
+.eyebrow{color:var(--green);font-size:.76rem;font-weight:850;letter-spacing:.14em;text-transform:uppercase}
+h2{color:var(--deep);font-size:clamp(1.75rem,3vw,2.45rem);line-height:1.15;letter-spacing:-.035em;margin:9px 0}
+.section-head p{color:var(--muted);margin:10px 0}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.benefit{background:white;border:1px solid #e5eee2;border-radius:20px;padding:23px;box-shadow:0 9px 25px #173b1708}
+.icon{width:44px;height:44px;border-radius:14px;background:var(--lime);display:grid;place-items:center;font-size:1.35rem;margin-bottom:13px}
+.benefit h3{color:var(--deep);margin:0 0 6px;font-size:1.05rem}.benefit p{color:var(--muted);font-size:.93rem;margin:0}
+.evolution{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center;background:#edf6e9;border:1px solid #e0ecdc;border-radius:28px;padding:clamp(22px,4vw,42px)}
+.evolution h2{margin-top:8px}.evolution p{color:var(--muted)}
+.evolution img{display:block;width:100%;border-radius:18px;background:white}
+.note{font-size:.78rem;color:#718073;margin-top:10px}
+.habits{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.habit{display:flex;gap:14px;align-items:flex-start;background:white;border:1px solid #e5eee2;border-radius:17px;padding:19px}
+.habit .icon{flex:none;margin:0}.habit strong{display:block;color:var(--deep);margin-bottom:3px}.habit p{margin:0;color:var(--muted);font-size:.91rem}
+.cta{margin:40px 0 26px;background:var(--deep);color:white;border-radius:26px;padding:38px 25px;text-align:center}
+.cta h2{color:white;margin:0 0 8px}.cta p{max-width:650px;margin:0 auto 20px;color:#d9e9dc}
+.cta .btn{background:white;color:var(--deep);box-shadow:none}.cta .btn:hover{background:var(--lime)}
+footer{text-align:center;padding:10px 0 34px;color:var(--muted);font-size:.8rem}
+@media(max-width:760px){.nav-links{gap:13px;font-size:.82rem}.hero{grid-template-columns:1fr;padding:30px 0 42px;gap:25px}.hero-art{min-height:290px}.benefits{grid-template-columns:1fr}.evolution{grid-template-columns:1fr}.habits{grid-template-columns:1fr}}
+@media(max-width:430px){nav{height:auto;padding:17px 0;align-items:flex-start}.nav-links{gap:10px;flex-direction:column;text-align:right}.brand{font-size:.94rem}.brand-mark{width:34px;height:34px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Navegação principal">
+<a class="brand" href="#"><span class="brand-mark">✦</span> Emagrecimento Saudável</a>
+<div class="nav-links"><a href="#beneficios">Benefícios</a><a href="#habitos">Hábitos</a><a href="#evolucao">Evolução</a></div>
+</nav>
+<header class="hero">
+<div>
+<div class="kicker">Saúde • equilíbrio • bem-estar</div>
+<h1>Sua melhor versão começa com <span>pequenos passos.</span></h1>
+<p class="lead">Emagrecer com saúde não precisa ser uma corrida. É sobre cuidar de você, respeitar seu corpo e construir hábitos que façam sentido para a sua vida.</p>
+<div class="actions"><a class="btn" href="#habitos">Quero começar</a><a class="text-link" href="#beneficios">Descubra como funciona →</a></div>
+</div>
+<div class="hero-art">
+<img src="imagens/evolucao-ilustrativa.svg" alt="Ilustração conceitual sobre evolução e hábitos saudáveis">
+<div class="pill">🌱 Um passo de cada vez</div>
+</div>
+</header>
+
+<section id="beneficios">
+<div class="section-head"><div class="eyebrow">Mais do que números</div><h2>Cuide da saúde por inteiro</h2><p>Pequenas mudanças consistentes podem contribuir para uma rotina com mais disposição e qualidade de vida.</p></div>
+<div class="benefits">
+<article class="benefit"><div class="icon">⚡</div><h3>Mais disposição</h3><p>Uma rotina equilibrada pode ajudar você a se sentir mais ativo no dia a dia.</p></article>
+<article class="benefit"><div class="icon">💚</div><h3>Bem-estar</h3><p>Cuide também da saúde emocional, do descanso e da relação com seu corpo.</p></article>
+<article class="benefit"><div class="icon">🌿</div><h3>Hábitos duradouros</h3><p>Escolhas realistas e sustentáveis valem mais do que soluções rápidas.</p></article>
+</div>
+</section>
+
+<section id="evolucao">
+<div class="evolution">
+<div><div class="eyebrow">Sua jornada é única</div><h2>Progresso não tem uma única aparência.</h2><p>Observe também conquistas como dormir melhor, ganhar força, ter mais energia e manter uma rotina que respeite seus limites.</p><p class="note"><strong>Importante:</strong> a imagem ao lado é uma ilustração fictícia, não representa uma pessoa real nem promete resultados. Cada organismo responde de forma diferente.</p></div>
+<img src="imagens/evolucao-ilustrativa.svg" alt="Ilustração fictícia de evolução, usada apenas como representação visual">
+</div>
+</section>
+
+<section id="habitos">
+<div class="section-head"><div class="eyebrow">Comece no seu ritmo</div><h2>4 hábitos para colocar em prática</h2><p>Não precisa mudar tudo de uma vez. Escolha um primeiro passo possível e avance com constância.</p></div>
+<div class="habits">
+<article class="habit"><div class="icon">🥗</div><div><strong>Alimentação equilibrada</strong><p>Busque variedade e refeições nutritivas, sem dietas extremas ou culpa.</p></div></article>
+<article class="habit"><div class="icon">🚶</div><div><strong>Movimento que dá prazer</strong><p>Encontre uma atividade de que goste e respeite seu condicionamento.</p></div></article>
+<article class="habit"><div class="icon">💧</div><div><strong>Hidratação</strong><p>Beba água ao longo do dia, considerando suas necessidades individuais.</p></div></article>
+<article class="habit"><div class="icon">🌙</div><div><strong>Sono e descanso</strong><p>Priorize boas noites de sono e momentos de recuperação.</p></div></article>
+</div>
+</section>
+
+<div class="cta"><h2>O importante é cuidar de você.</h2><p>Respeite seu tempo, celebre cada conquista e lembre-se: saúde é uma jornada, não uma competição.</p><a class="btn" href="#habitos">Dar meu primeiro passo</a></div>
+<footer>Conteúdo educativo e informativo. Para um plano individual e seguro, procure orientação de nutricionista e profissional de saúde.</footer>
+</div>
+</body>
+</html>
