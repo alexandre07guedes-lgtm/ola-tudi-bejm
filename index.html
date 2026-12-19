@@ -1,60 +1,33 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <title>Meu Treino</title>
-  <style>
-    :root{color-scheme:dark;--bg:#0b1220;--panel:#151f30;--muted:#9aa8bb;--text:#f4f7fb;--accent:#9be15d;--line:#29364a}
-    *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top right,#1d3440 0,transparent 38%),var(--bg);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--text)}
-    main{width:min(920px,92%);margin:48px auto}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.76rem}
-    h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.05;margin:10px 0}.intro{color:var(--muted);margin:0 0 28px}
-    .top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}.stats{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}
-    .stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:18px}.stat{padding:14px 18px;min-width:130px}.stat strong{display:block;font-size:1.55rem}.stat span{color:var(--muted);font-size:.85rem}
-    .progress{height:9px;background:#263247;border-radius:20px;overflow:hidden;margin:8px 0 24px}.bar{height:100%;width:0;background:var(--accent);transition:width .2s}
-    .card{padding:22px;margin:14px 0}.card-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.card h2{font-size:1.2rem;margin:0}.tag{font-size:.78rem;color:var(--accent);background:#293b2c;padding:5px 10px;border-radius:30px}
-    .exercise{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.exercise:last-child{border:0}.exercise input{width:19px;height:19px;accent-color:var(--accent)}.exercise label{flex:1}.detail{display:block;color:var(--muted);font-size:.85rem}.exercise.done label{text-decoration:line-through;color:var(--muted)}
-    button{border:0;border-radius:12px;padding:11px 16px;font-weight:700;cursor:pointer;background:var(--accent);color:#14200e}button.secondary{background:#263247;color:var(--text)}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-    footer{color:var(--muted);font-size:.85rem;text-align:center;margin:36px 0}
-    @media(max-width:560px){main{margin:30px auto}.card{padding:17px}.stat{flex:1;min-width:100px}}
-  </style>
-</head>
-<body>
-<main>
-  <div class="top"><div><div class="eyebrow">Rotina • foco • evolução</div><h1>Meu Treino<span style="color:var(--accent)">.</span></h1><p class="intro">Um passo de cada vez. Marque os exercícios conforme concluir.</p></div><span class="tag">TREINO A · SUPERIOR</span></div>
-  <section class="stats" aria-label="Resumo do treino">
-    <div class="stat"><strong id="count">0/6</strong><span>Exercícios feitos</span></div>
-    <div class="stat"><strong id="percent">0%</strong><span>Concluído</span></div>
-    <div class="stat"><strong>45–60</strong><span>Minutos estimados</span></div>
-  </section>
-  <div class="progress" aria-label="Progresso do treino"><div class="bar" id="bar"></div></div>
-  <section class="card">
-    <div class="card-head"><h2>💪 Aquecimento</h2><span class="tag">5–10 min</span></div>
-    <div class="exercise"><input type="checkbox" id="warm"><label for="warm">Mobilidade e caminhada <span class="detail">Movimente ombros, braços e faça caminhada leve.</span></label></div>
-  </section>
-  <section class="card">
-    <div class="card-head"><h2>🏋️ Parte principal</h2><span class="tag">3 séries cada</span></div>
-    <div class="exercise"><input type="checkbox" id="e1"><label for="e1">Supino ou flexão <span class="detail">10–12 repetições · Peitoral</span></label></div>
-    <div class="exercise"><input type="checkbox" id="e2"><label for="e2">Puxada na frente <span class="detail">10–12 repetições · Costas</span></label></div>
-    <div class="exercise"><input type="checkbox" id="e3"><label for="e3">Desenvolvimento de ombros <span class="detail">10–12 repetições · Ombros</span></label></div>
-    <div class="exercise"><input type="checkbox" id="e4"><label for="e4">Rosca direta <span class="detail">12 repetições · Bíceps</span></label></div>
-    <div class="exercise"><input type="checkbox" id="e5"><label for="e5">Tríceps na polia <span class="detail">12 repetições · Tríceps</span></label></div>
-  </section>
-  <section class="card">
-    <div class="card-head"><h2>🧘 Finalização</h2><span class="tag">5 min</span></div>
-    <div class="exercise"><input type="checkbox" id="cool"><label for="cool">Alongamento leve <span class="detail">Respire e alongue sem forçar.</span></label></div>
-  </section>
-  <div class="actions"><button id="reset" class="secondary">Reiniciar treino</button><button id="finish">Concluir treino</button></div>
-  <footer>Respeite seus limites, mantenha a técnica e ajuste as cargas com orientação profissional.</footer>
-</main>
-<script>
-  const checks=[...document.querySelectorAll('input[type="checkbox"]')];
-  function update(){const n=checks.filter(c=>c.checked).length;document.getElementById('count').textContent=n+'/'+checks.length;document.getElementById('percent').textContent=Math.round(n/checks.length*100)+'%';document.getElementById('bar').style.width=(n/checks.length*100)+'%';checks.forEach(c=>c.closest('.exercise').classList.toggle('done',c.checked));}
-  checks.forEach(c=>c.addEventListener('change',update));
-  document.getElementById('reset').addEventListener('click',()=>{checks.forEach(c=>c.checked=false);update();});
-  document.getElementById('finish').addEventListener('click',()=>{if(checks.every(c=>c.checked)){alert('Treino concluído! Parabéns pela dedicação! 💪');}else{alert('Faltam '+checks.filter(c=>!c.checked).length+' itens. Continue no seu ritmo!');}});
-  update();
-</script>
-</body>
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f8f2"><title>Emagrecimento com Saúde</title>
+<style>
+:root{--green:#287a3b;--deep:#174b29;--mint:#e9f5e5;--ink:#203126;--muted:#657568}
+*{box-sizing:border-box}body{margin:0;background:#f7faf6;color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+main{width:min(920px,92%);margin:38px auto 60px}.hero{background:linear-gradient(135deg,#e7f5e2,#fff);border:1px solid #dcebd8;border-radius:26px;padding:clamp(24px,5vw,48px)}
+.eyebrow{color:var(--green);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:clamp(2.3rem,7vw,4.3rem);line-height:1.04;letter-spacing:-.04em;margin:12px 0;color:var(--deep)}
+p{margin:10px 0}.lead{font-size:1.12rem;color:var(--muted);max-width:650px}
+.tag{display:inline-block;background:#d7edcf;color:var(--deep);padding:6px 12px;border-radius:30px;font-size:.8rem;font-weight:700}
+section{margin:24px 0}.card{background:white;border:1px solid #e1eae0;border-radius:20px;padding:22px;box-shadow:0 8px 25px #183c1809}
+h2{margin:0 0 10px;font-size:1.35rem;color:var(--deep)}.proof{width:100%;display:block;border-radius:14px;margin:14px 0 8px}
+.note{font-size:.83rem;color:#6d786e}.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.step{background:var(--mint);border-radius:14px;padding:16px}.step strong{display:block;color:var(--deep);margin-bottom:4px}
+.call{background:var(--deep);color:#fff;border-radius:20px;padding:24px;text-align:center}.call h2{color:white}
+footer{text-align:center;color:var(--muted);font-size:.82rem;margin:28px 0}
+@media(max-width:600px){.steps{grid-template-columns:1fr}main{margin:18px auto 40px}.card{padding:17px}}
+</style></head>
+<body><main>
+<header class="hero"><span class="eyebrow">Saúde • constância • bem-estar</span><h1>Emagrecer com saúde começa com pequenos passos.</h1><p class="lead">Uma jornada possível, sem fórmulas mágicas ou cobranças. O foco é construir hábitos que façam bem ao corpo e que você consiga manter.</p><span class="tag">Seu ritmo. Sua evolução.</span></header>
+<section class="card"><h2>Uma evolução para inspirar</h2><img class="proof" src="imagens/evolucao-ilustrativa.svg" alt="Ilustração fictícia de antes e depois"><p class="note"><strong>Imagem meramente ilustrativa:</strong> as figuras não são pessoas reais e não comprovam um resultado verdadeiro. Cada corpo responde de uma maneira diferente.</p></section>
+<section class="card"><h2>4 hábitos para começar</h2><div class="steps">
+<div class="step"><strong>🥗 Alimentação equilibrada</strong>Prefira variedade, alimentos in natura e refeições que tragam saciedade.</div>
+<div class="step"><strong>🚶 Movimento diário</strong>Escolha uma atividade de que goste e aumente aos poucos, respeitando seus limites.</div>
+<div class="step"><strong>💧 Hidratação</strong>Beba água ao longo do dia, ajustando a quantidade às suas necessidades.</div>
+<div class="step"><strong>🌙 Sono e descanso</strong>Procure manter horários regulares e dar ao corpo tempo para recuperar.</div>
+</div></section>
+<section class="call"><h2>O importante é continuar.</h2><p>Valorize também as conquistas que a balança não mostra: mais disposição, força, saúde e confiança.</p></section>
+<footer>Conteúdo educativo. Para um plano individual e seguro, procure orientação de nutricionista e profissional de saúde.</footer>
+</main></body></html>
